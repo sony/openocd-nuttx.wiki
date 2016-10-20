@@ -17,5 +17,5 @@ to let OpenOCD know internal variables of the NuttX to obtain thread information
 
 In case that if thread names are not shown correctly on gdb, please try ```stepi``` on gdb. This will just execute one machine instruction, and re-obtain all thread information from OpenOCD.
 
-In case that if thread states are not shown correctly, please check your NuttX configuration (e.g ```CONFIG_DISABLE_SIGNALS, CONFIG_DISABLE_MQUEUE```) and modify ```src/rtos/nuttx.c```.
+In case that if thread states are not shown correctly, please check your NuttX configuration (e.g ```CONFIG_DISABLE_SIGNALS, CONFIG_DISABLE_MQUEUE```) and modify ```src/rtos/nuttx_header.h```.
 
