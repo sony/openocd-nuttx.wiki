@@ -12,12 +12,11 @@ define hookpost-symbol-file
 end
 ```
 
-First connect gdb to a target then load symbols of NuttX with gdb, the above hook will be called
-to let OpenOCD know internal variables of the NuttX to obtain thread information.
+First connect gdb to a target by '```target extended-remote :3333```' then load symbols of NuttX with gdb by '```symbole-file ./nuttx```' , the above hook will be called to let OpenOCD know internal variables of the NuttX to obtain thread information. (NOTE: if you use '```file```' command on gdb, please change the above hook to '```hookpost-file```')
 
-In case that if thread names are not shown correctly on gdb, please try ```stepi``` on gdb. This will just execute one machine instruction, and re-obtain all thread information from OpenOCD.
+In case that if thread names are not shown correctly on gdb, please try '```stepi```' command on gdb. This will just execute one machine instruction, and re-obtain all thread information from OpenOCD.
 
-In case that if thread states are not shown correctly, please check your NuttX configuration (e.g ```CONFIG_DISABLE_SIGNALS, CONFIG_DISABLE_MQUEUE```) and modify ```src/rtos/nuttx_header.h```.
+In case that if thread states are not shown correctly, please check your NuttX build configuration (e.g. ```CONFIG_DISABLE_SIGNALS, CONFIG_DISABLE_MQUEUE``` in ```defconfig```) and modify ```src/rtos/nuttx_header.h```.
 
 References:
 
