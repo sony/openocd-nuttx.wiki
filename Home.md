@@ -1,6 +1,6 @@
 This repository was forked from OpenOCD 0.9.0 release and NuttX thread support was added by Sony.
 
-To get openocd working with the NuttX, please add following settings in .gdbinit
+To get openocd working with the NuttX, please add the following settings in ```~/.gdbinit```.
 
 ```
 define hookpost-symbol-file
