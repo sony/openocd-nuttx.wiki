@@ -12,7 +12,7 @@ define hookpost-symbol-file
 end
 ```
 
-First connect to a target then load symbols of NuttX with gdb, the above hook will be called
+First connect gdb to a target then load symbols of NuttX with gdb, the above hook will be called
 to let OpenOCD know internal variables of the NuttX to obtain thread information.
 
 In case that if thread names are not shown correctly on gdb, please try ```stepi``` on gdb. This will just execute one machine instruction, and re-obtain all thread information from OpenOCD.
