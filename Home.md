@@ -19,3 +19,7 @@ In case that if thread names are not shown correctly on gdb, please try ```stepi
 
 In case that if thread states are not shown correctly, please check your NuttX configuration (e.g ```CONFIG_DISABLE_SIGNALS, CONFIG_DISABLE_MQUEUE```) and modify ```src/rtos/nuttx_header.h```.
 
+References:
+
+1. Yahoo Groups! NuttX Embedded RTOS forum: [Sony talks about NuttX at ARM TechCon ](https://beta.groups.yahoo.com/neo/groups/nuttx/conversations/topics/13060) 
+2. ARM TechCon 2016: [Developing Audio Products with Cortex-M3/NuttX/C++11](http://schedule.armtechcon.com/session/developing-audio-products-with-cortex-m3nuttxc11)
