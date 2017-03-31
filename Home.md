@@ -22,3 +22,6 @@ References:
 
 1. Yahoo Groups! NuttX Embedded RTOS forum: [Sony talks about NuttX at ARM TechCon ](https://beta.groups.yahoo.com/neo/groups/nuttx/conversations/topics/13060) 
 2. ARM TechCon 2016: [Developing Audio Products with Cortex-M3/NuttX/C++11](http://schedule.armtechcon.com/session/developing-audio-products-with-cortex-m3nuttxc11)
+3. Embedded Linux Conference 2017 North America
+(https://www.youtube.com/watch?v=T8fLjWyI5nI&t=0s)
+
