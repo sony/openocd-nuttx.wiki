@@ -1,4 +1,4 @@
-This repository was forked from [OpenOCD](http://openocd.org/) 0.9.0 release and [NuttX](http://nuttx.org/) thread support was added by Sony.
+This repository was forked from [OpenOCD](http://openocd.org/) v0.9.0 release and [NuttX](http://nuttx.org/) thread support was added by Sony. The repository is now based on v0.10.0.
 
 To get openocd working with the NuttX, please add the following settings to ```~/.gdbinit```.
 
